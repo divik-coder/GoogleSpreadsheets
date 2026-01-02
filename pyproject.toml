@@ -1,0 +1,13 @@
+[project]
+name = "google-sheets"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.111.0",
+    "google-api-python-client==2.129.0",
+    "google-auth==2.29.0",
+    "google-auth-httplib2==0.2.0",
+    "uvicorn==0.29.0",
+]
